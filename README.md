@@ -10,7 +10,36 @@ Nursery rhymes and familiar tales survive because each one compresses a lesson i
 
 The stories are memorable. The procedures are exact.
 
-> **Companion collection:** Mother Goose and [Simon Says](https://github.com/jawsublime-byte/simon-says) belong together. Mother Goose handles recurring repair, verification, evidence, automation, provenance, resilience, elimination, timing, and balance problems. Simon Says focuses more heavily on execution control, scope, investigation, testing, and keeping the agent aligned with the user's actual directive. If one collection is useful to you, I recommend cloning the other too.
+## Two companion collections — clone both!
+
+> [!IMPORTANT]
+> **Simon Says and Mother Goose are companion skill sets.** If you clone one, I recommend getting both. They tackle different sides of the same recurring AI-builder problems, and together give you a much broader set of controls.
+
+| Skill collection | What it helps you do |
+| --- | --- |
+| [**Simon Says**](https://github.com/jawsublime-byte/simon-says) | Stay on the approved build path, control scope, investigate hidden defects, test behavior, and keep your AI builder aligned with your instructions. |
+| [**Mother Goose**](https://github.com/jawsublime-byte/mother-goose) | Break failed repair loops, challenge unsupported claims, verify results independently, build resilience, preserve valuable behavior, and keep automation under control. |
+
+Both collections are free, open source, and independently usable. You do not need one to run the other, but I recommend keeping both available so you can choose the right skill for the problem.
+
+```bash
+git clone https://github.com/jawsublime-byte/simon-says.git
+git clone https://github.com/jawsublime-byte/mother-goose.git
+```
+
+Follow the installation instructions in each repository for your AI host.
+
+## NEW UPDATES
+
+**Check back often — both collections are actively evolving.**
+
+I'm building my own software products alongside these skill collections. When I run into a recurring problem and cannot find an existing skill that does exactly what I need, I build one. As I continue working, I refine existing skills and add new ones to address the problems I encounter along the way.
+
+These aren't meant to be static collections. The goal is to turn lessons from real AI-assisted builds into practical, reusable skills that other builders can use in their own projects.
+
+The next time you stop by, please give the repositories a star if you find them useful, and tell your friends about them. You can also use GitHub's **Watch** option to follow new activity. Every bit of support helps more builders discover these free tools.
+
+**[Visit and star Simon Says](https://github.com/jawsublime-byte/simon-says) · [Visit and star Mother Goose](https://github.com/jawsublime-byte/mother-goose)**
 
 ## Why I built this
 
